@@ -2,7 +2,7 @@
 
 A full-stack **MERN** (MongoDB, Express.js, React.js, Node.js) application that helps individuals and students track monthly income and expenses, set category-level spending budgets with automatic threshold alerts, visualize cashflow trends, and export filtered financial records.
 
-> **Repository:** `<ADD_YOUR_PUBLIC_GITHUB_REPO_URL>`  
+> **Repository:** `https://github.com/vinayy-1/SpendSense/blob/main/README.md`  
 > **Live Demo / Walkthrough:** `<ADD_DEMO_VIDEO_OR_HOSTED_URL_IF_APPLICABLE>`
 
 ---
